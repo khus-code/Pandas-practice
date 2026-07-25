@@ -1,0 +1,4 @@
+NaN(Not a number)
+None(for object types)
+isnll()
+True-Nan is missing
